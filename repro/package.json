@@ -1,0 +1,7 @@
+{
+  "name": "playwright-project-dependencies-repro",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}
